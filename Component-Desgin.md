@@ -1,1 +1,1 @@
-![]([[/Images/Arch.PNG])
+![](https://github.com/ScriptKiddie47/ipl-dashboard/blob/main/wiki_Images/Arch.PNG)
