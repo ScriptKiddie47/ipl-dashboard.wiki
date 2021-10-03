@@ -1,1 +1,1 @@
-![]([[/images/Arch.PNG])
+![]([[/Images/Arch.PNG])
