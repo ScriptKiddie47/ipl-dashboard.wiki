@@ -16,3 +16,19 @@
 
 * Pages Folder - Page Components
 * Components folder - Individual Components
+* API calls using FX [ Do something when the component loads ]
+***
+### Component Breakdown
+App
+--- Team Page
+------------- Match Detailed Card
+------------- Match Small Card
+
+
+
+
+
+
+
+
+
