@@ -19,10 +19,10 @@
 * API calls using FX [ Do something when the component loads ]
 ***
 ### Component Breakdown
-> App
-> --- Team Page
-> ------------- Match Detailed Card
-> ------------- Match Small Card
+* App 
+* ---Team Page
+* ------------- Match Detailed Card
+* ------------- Match Small Card
 
 
 
