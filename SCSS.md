@@ -2,7 +2,7 @@
 
 C:\Users\ritam\Documents\GitHub\ipl-dashboard\src\ipl-frontend>yarn add node-sass -D\
 [D is for Developer Dependency , once be compiled and deployed we don't need it anymore ]\
-There needs to be name-change of css files to scss to support sass.\n
+There needs to be name-change of css files to scss to support sass.\
 
 
 
