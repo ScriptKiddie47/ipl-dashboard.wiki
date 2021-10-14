@@ -25,9 +25,8 @@
 * ------------- Match Small Card
 
 
-
-
-
+***
+Hash Router -> Solves Direct Route Problem , refresh any link and it re-directs instead of failing. 
 
 
 
