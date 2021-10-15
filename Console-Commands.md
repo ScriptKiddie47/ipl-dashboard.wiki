@@ -1,4 +1,4 @@
-`npx create-react-app ipl-frontend
+npx create-react-app ipl-frontend
 
 -------------------------------------------------------------------
 
@@ -52,4 +52,3 @@ C:\Users\ritam\Documents\GitHub\ipl-dashboard\src\ipl-frontend>yarn build
 C:\Users\ritam\Documents\GitHub\ipl-dashboard>mvn install
 
 -------------------------------------------------------------------
-`
