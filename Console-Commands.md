@@ -20,9 +20,6 @@ C:\Users\ritam\Documents\GitHub\ipl-dashboard\src>dir
 
  Directory of C:\Users\ritam\Documents\GitHub\ipl-dashboard\src
 
-06-10-2021  22:37    <DIR>          .
-06-10-2021  22:37    <DIR>          ..
-06-10-2021  22:40    <DIR>          ipl-frontend
 Compiled successfully!
 
 You can now view ipl-frontend in the browser.    
